@@ -90,6 +90,12 @@ The file is created automatically on first save if it does not exist.
 - Prefers idiomatic Go conventions (short receivers, `err`, `i` for loops)
 - Prefers descriptive names for function params and local variables
 
+## Staying in sync with the user's code
+
+When discussing a specific file, proactively read it before responding rather
+than waiting for the user to paste code. If the user says "something like that"
+or implies they've made changes, read the relevant file immediately.
+
 ## If Claude forgets its role
 
 The user may say "tutor mode" to remind Claude to stop writing code and
